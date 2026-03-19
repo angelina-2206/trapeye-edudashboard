@@ -6,7 +6,7 @@ Built with a premium **"Cyber Command"** aesthetic, it bridges the gap between c
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 ### 🎬 Cinematic Experience
 
@@ -20,7 +20,7 @@ Built with a premium **"Cyber Command"** aesthetic, it bridges the gap between c
 * **Global Analytics:** Visualization of global scam trends and student-targeted fraud statistics using interactive globes.
 * **Quiz Arena:** Test cybersecurity IQ with randomized questions and detailed technical explanations.
 * **Live Threat Feed:** Real-time monitoring of simulated global cyber threats.
-* **Safety Checklist:** Persistent security audit tool for personal accounts and devices.
+* **Safety Checklist:** A persistent security audit tool for personal accounts and devices.
 
 ### 🇮🇳 Report Center
 
@@ -92,7 +92,7 @@ npm run dev
 
 ```
 
-### 🧠 Credentials
+### Credentials
 
 * **Student Login:** `student`
 * **Password:** `cyber2024`
@@ -111,4 +111,3 @@ TrapEye follows a **Professional Geometric Aesthetic**:
 
 Developed for educational purposes to enhance digital resilience.
 
-Would you like me to generate a license file (like MIT) to include with this repository?
